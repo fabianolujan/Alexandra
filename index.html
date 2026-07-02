@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONG Colli — Preservamos lo nuestro</title>
+<meta name="description" content="ONG juvenil en defensa del Museo de los Colli, fundado por Enrique Niquín en Comas, Lima — guardián autodidacta de la cultura preincaica Collique desde 1965.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23241a10'/%3E%3Cpath d='M3 21h18M4 21V10M20 21V10M2 10l10-6 10 6M6 10v11M10 10v11M14 10v11M18 10v11' stroke='%23d9a94f' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-museum" viewBox="0 0 24 24"><path d="M3 21h18M4 21V10M20 21V10M2 10l10-6 10 6M6 10v11M10 10v11M14 10v11M18 10v11"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-4.35-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.65-8 11-8 11z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-vase" viewBox="0 0 24 24"><path d="M9.5 3h5l.8 2.6-1.3 1.9c2.3 1.1 3.5 3.9 3.5 6.7 0 3.9-2.9 6.8-6.5 6.8s-6.5-2.9-6.5-6.8c0-2.8 1.2-5.6 3.5-6.7L6.7 5.6 9.5 3z"/><path d="M9.5 3h5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-1.8-1.3-4.3-2-7-2v14c2.7 0 5.2.7 7 2 1.8-1.3 4.3-2 7-2V4c-2.7 0-5.2.7-7 2z"/><path d="M12 6v14"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.7 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.7-3.8-9S9.5 5.5 12 3z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.6"/><path d="M15.5 14.2c2.7.4 4.5 2.5 4.5 5.3"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 11.5V4h7.5L21 14.5 13.5 22 3 11.5z"/><circle cx="7.5" cy="8" r="1.4"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 10.7a3 3 0 0 0 4.2 4.2M6.7 6.9C4.4 8.3 2.7 10.4 2 12c1.6 3.6 5.4 7 10 7 1.6 0 3.1-.4 4.4-1.1M9.9 4.3A10.4 10.4 0 0 1 12 4c4.6 0 8.4 3.4 10 7-.5 1.2-1.3 2.5-2.3 3.7"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 6C4.5 7 3 9.3 3 12v6h6v-6H6c0-1.8 1-3.2 2.5-4L7 6zM17 6c-2.5 1-4 3.3-4 6v6h6v-6h-3c0-1.8 1-3.2 2.5-4L17 6z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4S8 3 5 10c-2.4 5.6 2 9 6 9 6 0 9-6 9-15z"/><path d="M6 19C10 13 14 9 20 5"/></symbol>
+  <symbol id="i-handheart" viewBox="0 0 24 24"><path d="M12 20s-6.5-3.6-6.5-8.6A3.9 3.9 0 0 1 12 8.6a3.9 3.9 0 0 1 6.5 2.8c0 5-6.5 8.6-6.5 8.6z"/><path d="M2 15l3-1.4 3.2 1.1 4-1.3M22 15l-3-1.4-2 .7"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 10v4l4 1v4h3v-4l10 3V6L7 9H3z"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.2L15.8 5 19 8.2 8.2 19 4 20z"/><path d="M13.5 6.5l4 3.2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l1 13H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 6.5l9 6.5 9-6.5"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+</svg>
+
+<a class="skip-link" href="#inicio">Ir al contenido</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#inicio">
+      <span class="logo-badge"><svg class="icon"><use href="#i-museum"/></svg></span>
+      <span class="logo-text">
+        <strong>ONG COLLI</strong>
+        <small>Preservamos lo nuestro</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#contexto" class="nav-link">Contexto</a>
+      <a href="#solucion" class="nav-link">Solución</a>
+      <a href="#equipo" class="nav-link">Equipo</a>
+      <a href="#apoyar" class="nav-link">Apoyar</a>
+    </nav>
+
+    <a href="#apoyar" class="btn btn-primary btn-sm header-cta">
+      <svg class="icon"><use href="#i-heart"/></svg> Apoya nuestra misión
+    </a>
+
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <svg class="icon"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-mountains"></div>
+      <div class="hero-ruins"></div>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <p class="eyebrow eyebrow-light">— Comas, Lima · Proyecto grupal 2025</p>
+        <h1 class="hero-title">
+          Preservar<br>
+          <span class="accent">los Colli</span><br>
+          es preservar<br>
+          el <span class="accent">Perú.</span>
+        </h1>
+        <p class="hero-desc">
+          Una ONG juvenil en defensa del Museo de los Colli, fundado por Enrique Niquín
+          en Comas, Lima — guardián autodidacta de la cultura preincaica Collique desde 1965.
+        </p>
+        <div class="hero-actions">
+          <a href="#contexto" class="btn btn-primary">
+            <svg class="icon"><use href="#i-museum"/></svg> Conoce el proyecto
+          </a>
+          <a href="#apoyar" class="btn btn-outline">
+            <svg class="icon"><use href="#i-heart"/></svg> Apoya al museo
+          </a>
+        </div>
+      </div>
+
+      <aside class="mission-card reveal" style="--delay:.15s">
+        <h3><svg class="icon"><use href="#i-sun"/></svg> Nuestra misión</h3>
+        <p>
+          Preservar, visibilizar y difundir la cultura Colli a través de la educación,
+          la tecnología y la comunidad. Cada acción cuenta para que este legado no se pierda.
+        </p>
+        <hr>
+        <div class="mission-stats">
+          <div><svg class="icon"><use href="#i-calendar"/></svg><span>Desde 1965</span></div>
+          <div><svg class="icon"><use href="#i-pin"/></svg><span>Comas, Lima</span></div>
+          <div><svg class="icon"><use href="#i-vase"/></svg><span>Cultura Collique</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SOLUCIÓN TEASER (claro) -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-dark">— Nuestra solución —</p>
+        <h2>Visibilizar lo que el Estado ignoró</h2>
+        <p class="section-sub">
+          Creamos una organización juvenil con seis áreas de trabajo para fortalecer el Museo de los Colli,
+          mejorar su visibilidad y generar un impacto sostenible en nuestra comunidad.
+        </p>
+      </div>
+
+      <div class="grid grid-3 teaser-cards">
+        <article class="card card-light reveal">
+          <span class="icon-circle icon-circle-dark"><svg class="icon"><use href="#i-book"/></svg></span>
+          <h3>01. Comercialización Cultural</h3>
+          <p>Venta de libros, cuentos ilustrados y talleres educativos para niños basados en la historia y mitología de la cultura Collique.</p>
+          <a href="#solucion" class="link-arrow">Saber más <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card card-light reveal" style="--delay:.1s">
+          <span class="icon-circle icon-circle-dark"><svg class="icon"><use href="#i-globe"/></svg></span>
+          <h3>02. Plataforma Digital</h3>
+          <p>Museo virtual en línea donde se puede conocer la historia, adquirir productos culturales y realizar donaciones desde cualquier parte.</p>
+          <a href="#plataforma" class="link-arrow">Saber más <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card card-light reveal" style="--delay:.2s">
+          <span class="icon-circle icon-circle-dark"><svg class="icon"><use href="#i-users"/></svg></span>
+          <h3>03. Red Comunitaria</h3>
+          <p>Articulación con colegios, universidades y colectivos culturales para generar visitas, voluntariados y programas de educación.</p>
+          <a href="#equipo" class="link-arrow">Saber más <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEXTO -->
+  <section class="section section-dark" id="contexto">
+    <div class="container">
+      <p class="eyebrow eyebrow-light reveal">— 01 Contexto</p>
+      <div class="grid grid-2 contexto-top">
+        <div class="reveal">
+          <h2>El museo que nadie <span class="accent">vio</span></h2>
+          <p class="lead">
+            Fundado en el año 2003 por Enrique Niquín, investigador autodidacta que desde 1965
+            se dedicó a explorar y documentar los vestigios arqueológicos de la cultura Collique,
+            un pueblo preincaico que habitó el valle del río Chillón.
+          </p>
+          <span class="pill"><svg class="icon"><use href="#i-pin"/></svg> Comas, Lima, Perú</span>
+        </div>
+        <div class="media-card reveal" style="--delay:.15s">
+          <div class="media-art media-art-pottery" aria-hidden="true"></div>
+          <div class="media-caption">
+            <h4><svg class="icon"><use href="#i-museum"/></svg> El Museo de los Colli</h4>
+            <p>Basado en entrevista directa al Sr. Enrique Niquín, fundador y director del Museo de los Colli.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2 contexto-cards">
+        <div class="card card-dark reveal">
+          <h4>¿Qué guarda el museo?</h4>
+          <ul class="feature-list">
+            <li><svg class="icon"><use href="#i-vase"/></svg> Huacos originales y réplicas</li>
+            <li><svg class="icon"><use href="#i-museum"/></svg> Maqueta de la Fortaleza de Collique</li>
+            <li><svg class="icon"><use href="#i-pin"/></svg> Mapas y paneles informativos</li>
+            <li><svg class="icon"><use href="#i-book"/></svg> Historietas y libros de la cultura</li>
+          </ul>
+        </div>
+        <div class="card card-dark reveal" style="--delay:.1s">
+          <h4>La problemática</h4>
+          <div class="problematica">
+            <span class="icon-circle icon-circle-outline"><svg class="icon"><use href="#i-eyeoff"/></svg></span>
+            <p>
+              A pesar de su valor histórico y educativo, el museo opera en condiciones muy limitadas:
+              funciona dentro de la propia vivienda de su fundador, no cuenta con respaldo económico estable y,
+              según declaraciones del propio Niquín,
+              <strong class="accent"> no ha recibido apoyo formal del Ministerio de Cultura ni de las autoridades locales.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <blockquote class="quote-banner reveal">
+        <svg class="icon"><use href="#i-quote"/></svg>
+        <p>“La cultura Collique existió.<br>Nosotros existimos para que no sea olvidada.”</p>
+        <cite>— Enrique Niquín</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FUNDADOR -->
+  <section class="section section-dark section-alt" id="fundador">
+    <div class="container">
+      <p class="eyebrow eyebrow-light reveal">— Nuestro fundador</p>
+      <div class="grid grid-2 fundador-grid">
+        <div class="founder-photo reveal">
+          <div class="founder-art" aria-hidden="true"></div>
+          <span class="founder-badge"><svg class="icon"><use href="#i-vase"/></svg></span>
+          <div class="founder-caption">
+            <h4>Enrique Niquín</h4>
+            <small>Fundador &amp; Director</small>
+            <p>Investigador · Arqueólogo · Guardián de los Colli</p>
+          </div>
+        </div>
+        <div class="reveal" style="--delay:.15s">
+          <h2>Desde 1965, sin apoyo,<br>pero <span class="accent">sin rendirse</span></h2>
+          <hr class="hr-short">
+          <p>
+            Enrique Niquín comenzó su investigación sobre la cultura Collique en 1965, cuando era
+            prácticamente desconocida para el público general. Durante décadas, recorrió el valle
+            del río Chillón, documentó vestigios, recopiló testimonios y construyó desde cero el
+            único repositorio físico sobre esta civilización.
+          </p>
+          <p>
+            En 2003, formalizó su trabajo abriendo el Museo de los Colli dentro de su propia vivienda
+            en Comas — un acto de convicción pura, sin financiamiento público, sin infraestructura
+            estatal, sin el respaldo institucional que merecía.
+          </p>
+          <p><em>Nuestro proyecto nace de una entrevista con él.<br>Sus palabras fueron el punto de partida de todo lo que aquí presentamos.</em></p>
+          <div class="chip-row">
+            <div class="chip"><svg class="icon"><use href="#i-calendar"/></svg><div><strong>58 años</strong><small>de investigación activa</small></div></div>
+            <div class="chip"><svg class="icon"><use href="#i-pin"/></svg><div><strong>Comas</strong><small>Distrito de Lima Norte</small></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-bar reveal">
+        <div><svg class="icon"><use href="#i-museum"/></svg><strong>2003</strong><small>Año de fundación</small></div>
+        <div><svg class="icon"><use href="#i-search"/></svg><strong>1965</strong><small>Inicio de investigación</small></div>
+        <div><svg class="icon"><use href="#i-doc"/></svg><strong>+500</strong><small>Piezas documentadas</small></div>
+        <div><svg class="icon"><use href="#i-users"/></svg><strong>6</strong><small>Jóvenes integrantes</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUCIÓN DETALLADA -->
+  <section class="section section-dark" id="solucion">
+    <div class="container">
+      <div class="grid grid-2 solucion-head">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-light">— Nuestra solución</p>
+          <h2>visibilizar lo que el <span class="accent">Estado</span> ignoró</h2>
+        </div>
+        <p class="lead reveal" style="--delay:.1s">
+          La solución consiste en la creación de una Organización No Gubernamental (ONG) juvenil,
+          conformada por seis integrantes, con el objetivo principal de mejorar el marketing,
+          la visibilidad y la sostenibilidad económica de emprendimientos culturales como el Museo de los Colli.
+        </p>
+      </div>
+
+      <div class="grid grid-3 solucion-cards">
+        <article class="card card-dark card-numbered reveal">
+          <span class="card-number">01</span>
+          <span class="icon-circle"><svg class="icon"><use href="#i-book"/></svg></span>
+          <h3>Comercialización Cultural</h3>
+          <p>Venta de libros, cuentos ilustrados y talleres educativos para niños basados en la historia y mitología de la cultura Collique. Cada producto contribuye directamente al sostenimiento del museo.</p>
+          <hr>
+          <span class="tags"><svg class="icon"><use href="#i-tag"/></svg> Libros · Cuentos ilustrados · Talleres educativos</span>
+        </article>
+        <article class="card card-dark card-numbered reveal" style="--delay:.1s">
+          <span class="card-number">02</span>
+          <span class="icon-circle"><svg class="icon"><use href="#i-globe"/></svg></span>
+          <h3>Plataforma Digital</h3>
+          <p>Museo virtual en línea donde se puede conocer la historia, adquirir productos culturales y realizar donaciones. Visibilidad sin fronteras para un patrimonio que merece ser conocido por todo el Perú.</p>
+          <hr>
+          <span class="tags"><svg class="icon"><use href="#i-monitor"/></svg> Museo virtual · Tienda online · Donaciones</span>
+        </article>
+        <article class="card card-dark card-numbered reveal" style="--delay:.2s">
+          <span class="card-number">03</span>
+          <span class="icon-circle"><svg class="icon"><use href="#i-users"/></svg></span>
+          <h3>Red Comunitaria</h3>
+          <p>Articulación con colegios, universidades y colectivos culturales de Comas y Lima para generar visitas, voluntariados y programas de educación patrimonial que sostengan el museo a largo plazo.</p>
+          <hr>
+          <span class="tags"><svg class="icon"><use href="#i-heart"/></svg> Alianzas · Voluntariado · Educación patrimonial</span>
+        </article>
+      </div>
+
+      <div class="split-banner reveal">
+        <div><span class="icon-circle icon-circle-sm"></span>
+          <p>Nuestro enfoque combina cultura, tecnología y comunidad para proteger y compartir el legado Collique.</p>
+        </div>
+        <div><span class="icon-circle icon-circle-sm"><svg class="icon"><use href="#i-leaf"/></svg></span>
+          <p class="accent">Cada acción cuenta. Cada historia importa.<br>Juntos, preservamos lo nuestro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATAFORMA DIGITAL -->
+  <section class="section section-dark section-alt" id="plataforma">
+    <div class="container">
+      <div class="grid grid-2 plataforma-grid">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-light">— Plataforma digital</p>
+          <h2>El museo que entra en cada <span class="accent">pantalla</span></h2>
+          <p class="lead">
+            Nuestra plataforma digital lleva la historia de los Colli a donde estés.
+            Explora colecciones, conoce nuestra cultura y apoya su preservación desde
+            cualquier lugar del mundo.
+          </p>
+          <ul class="bullet-grid">
+            <li><svg class="icon"><use href="#i-book"/></svg><div><strong>Catálogo digital</strong><small>Huacos, textiles y artefactos con info detallada.</small></div></li>
+            <li><svg class="icon"><use href="#i-bag"/></svg><div><strong>Tienda cultural</strong><small>Libros, cuentos y material educativo sobre los Colli.</small></div></li>
+            <li><svg class="icon"><use href="#i-globe"/></svg><div><strong>Museo virtual 360°</strong><small>Recorre nuestras salas en un tour inmersivo.</small></div></li>
+            <li><svg class="icon"><use href="#i-shield"/></svg><div><strong>Donaciones seguras</strong><small>Tu apoyo se transforma en acciones con impacto real.</small></div></li>
+          </ul>
+          <a href="#apoyar" class="btn btn-primary"><svg class="icon"><use href="#i-globe"/></svg> Visitar museocolli.org</a>
+        </div>
+
+        <div class="laptop-mock reveal" style="--delay:.15s">
+          <div class="laptop-screen">
+            <div class="mock-browser-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mock-page">
+              <div class="mock-nav">
+                <strong><svg class="icon"><use href="#i-museum"/></svg> Museo de los Colli</strong>
+                <span>Inicio&nbsp; Colecciones&nbsp; Historia&nbsp; Apoyar</span>
+              </div>
+              <div class="mock-hero">
+                <h5>Descubre la historia de una<br>cultura que perdura en el tiempo.</h5>
+                <span class="mock-btn">Explorar colecciones</span>
+              </div>
+              <div class="mock-stats">
+                <div><strong>+500</strong><small>Piezas</small></div>
+                <div><strong>6</strong><small>Salas virtuales</small></div>
+                <div><strong>360°</strong><small>Tour inmersivo</small></div>
+                <div><strong>100%</strong><small>Accesible</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-4 plataforma-links">
+        <div class="reveal">
+          <span class="icon-circle"><svg class="icon"><use href="#i-book"/></svg></span>
+          <h4>Explora</h4>
+          <p>Descubre nuestra colección digital de huacos, textiles y artefactos con descripciones e imágenes en alta resolución.</p>
+          <a class="link-arrow" href="#">Ver catálogo <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="reveal" style="--delay:.05s">
+          <span class="icon-circle"><svg class="icon"><use href="#i-bag"/></svg></span>
+          <h4>Aprende</h4>
+          <p>Accede a libros, cuentos ilustrados y materiales educativos creados para valorar y comprender la cultura Colli.</p>
+          <a class="link-arrow" href="#">Ir a la tienda <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="reveal" style="--delay:.1s">
+          <span class="icon-circle"><svg class="icon"><use href="#i-globe"/></svg></span>
+          <h4>Vive la experiencia</h4>
+          <p>Recorre el museo con nuestro tour virtual 360° y siente la historia de los Colli desde cualquier dispositivo.</p>
+          <a class="link-arrow" href="#">Iniciar recorrido <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="reveal" style="--delay:.15s">
+          <span class="icon-circle"><svg class="icon"><use href="#i-handheart"/></svg></span>
+          <h4>Dona</h4>
+          <p>Cada donación permite conservar, investigar y difundir la cultura Colli para las futuras generaciones.</p>
+          <a class="link-arrow" href="#apoyar">Hacer una donación <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section class="section section-dark" id="equipo">
+    <div class="container">
+      <div class="grid grid-2 equipo-head">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-light">— Nuestro equipo</p>
+          <h2>Seis jóvenes, un <span class="accent">propósito</span></h2>
+        </div>
+        <p class="lead reveal" style="--delay:.1s">
+          Trabajo grupal de seis integrantes comprometidos con la preservación y visibilización
+          del patrimonio cultural de Lima Norte.
+        </p>
+      </div>
+
+      <div class="grid grid-6 equipo-cards">
+        <article class="card card-dark team-card reveal">
+          <span class="avatar">A<small>01</small></span>
+          <h4>Ana Torres</h4>
+          <span class="role">Coordinadora General</span>
+          <svg class="icon"><use href="#i-users"/></svg>
+          <p>Lidera la planificación estratégica y la coordinación del proyecto.</p>
+        </article>
+        <article class="card card-dark team-card reveal" style="--delay:.05s">
+          <span class="avatar">D<small>02</small></span>
+          <h4>Diego Quispe</h4>
+          <span class="role">Comunicaciones</span>
+          <svg class="icon"><use href="#i-megaphone"/></svg>
+          <p>Encargado de la comunicación y difusión en redes y medios digitales.</p>
+        </article>
+        <article class="card card-dark team-card reveal" style="--delay:.1s">
+          <span class="avatar">V<small>03</small></span>
+          <h4>Valeria Huamán</h4>
+          <span class="role">Diseño Digital</span>
+          <svg class="icon"><use href="#i-pencil"/></svg>
+          <p>Diseña experiencias visuales que conectan nuestra historia con las personas.</p>
+        </article>
+        <article class="card card-dark team-card reveal" style="--delay:.15s">
+          <span class="avatar">L<small>04</small></span>
+          <h4>Luis Cárdenas</h4>
+          <span class="role">Gestión de Proyectos</span>
+          <svg class="icon"><use href="#i-calendar"/></svg>
+          <p>Organiza tareas, tiempos y recursos para lograr nuestros objetivos.</p>
+        </article>
+        <article class="card card-dark team-card reveal" style="--delay:.2s">
+          <span class="avatar">S<small>05</small></span>
+          <h4>Sofía Mendoza</h4>
+          <span class="role">Investigación Cultural</span>
+          <svg class="icon"><use href="#i-search"/></svg>
+          <p>Investiga y documenta el patrimonio Collique para darle voz y valor.</p>
+        </article>
+        <article class="card card-dark team-card reveal" style="--delay:.25s">
+          <span class="avatar">C<small>06</small></span>
+          <h4>Carlos Flores</h4>
+          <span class="role">Tecnología y Plataforma</span>
+          <svg class="icon"><use href="#i-monitor"/></svg>
+          <p>Desarrolla y mantiene las herramientas tecnológicas del proyecto.</p>
+        </article>
+      </div>
+
+      <div class="split-banner reveal">
+        <div><span class="icon-circle icon-circle-sm"><svg class="icon"><use href="#i-handheart"/></svg></span>
+          <p>Creemos en el poder de la juventud para generar cambio.</p>
+        </div>
+        <div><span class="icon-circle icon-circle-sm"></span>
+          <p class="accent">Unidos por nuestra historia, trabajando por nuestro futuro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APOYAR -->
+  <section class="section section-dark section-alt" id="apoyar">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow-light">— Apoya nuestra misión</p>
+        <h2>Cada aporte preserva <span class="accent">un legado</span></h2>
+        <p class="section-sub section-sub-dark">
+          El 100% de las donaciones se destina al mantenimiento del museo, la digitalización
+          de piezas y los talleres educativos para niños de Comas.
+        </p>
+      </div>
+
+      <div class="grid grid-3 donate-cards">
+        <article class="card card-dark donate-card reveal">
+          <h3>Amigo Colli</h3>
+          <p class="price">S/ 20 <small>/ mes</small></p>
+          <ul class="feature-list">
+            <li><svg class="icon"><use href="#i-shield"/></svg> Recibe el boletín mensual</li>
+            <li><svg class="icon"><use href="#i-heart"/></svg> Mención en agradecimientos</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-block">Donar ahora</a>
+        </article>
+        <article class="card card-dark donate-card donate-featured reveal" style="--delay:.1s">
+          <span class="badge">Más elegido</span>
+          <h3>Guardián Colli</h3>
+          <p class="price">S/ 50 <small>/ mes</small></p>
+          <ul class="feature-list">
+            <li><svg class="icon"><use href="#i-shield"/></svg> Todo lo anterior</li>
+            <li><svg class="icon"><use href="#i-book"/></svg> Cuento ilustrado de regalo</li>
+            <li><svg class="icon"><use href="#i-users"/></svg> Invitación a visitas guiadas</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block">Donar ahora</a>
+        </article>
+        <article class="card card-dark donate-card reveal" style="--delay:.2s">
+          <h3>Embajador Colli</h3>
+          <p class="price">S/ 100 <small>/ mes</small></p>
+          <ul class="feature-list">
+            <li><svg class="icon"><use href="#i-shield"/></svg> Todo lo anterior</li>
+            <li><svg class="icon"><use href="#i-vase"/></svg> Réplica artesanal Collique</li>
+            <li><svg class="icon"><use href="#i-museum"/></svg> Reconocimiento en el museo físico</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-block">Donar ahora</a>
+        </article>
+      </div>
+
+      <div class="grid grid-2 apoyar-bottom">
+        <div class="card card-dark reveal">
+          <h4>Otras formas de apoyar</h4>
+          <ul class="feature-list">
+            <li><svg class="icon"><use href="#i-users"/></svg> Súmate como voluntario en el museo o talleres</li>
+            <li><svg class="icon"><use href="#i-handheart"/></svg> Propón alianzas institucionales o educativas</li>
+            <li><svg class="icon"><use href="#i-megaphone"/></svg> Ayúdanos difundiendo el proyecto en redes</li>
+          </ul>
+        </div>
+        <form class="card card-dark newsletter-form reveal" style="--delay:.1s">
+          <h4><svg class="icon"><use href="#i-mail"/></svg> Mantente informado</h4>
+          <p>Recibe novedades sobre el museo, la plataforma digital y nuestras campañas.</p>
+          <div class="form-row">
+            <input type="email" placeholder="tu@correo.com" required aria-label="Correo electrónico">
+            <button type="submit" class="btn btn-primary">Suscribirme</button>
+          </div>
+          <small class="form-note"></small>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#inicio">
+        <span class="logo-badge"><svg class="icon"><use href="#i-museum"/></svg></span>
+        <span class="logo-text"><strong>ONG COLLI</strong><small>Preservamos lo nuestro</small></span>
+      </a>
+      <p>ONG juvenil en defensa del Museo de los Colli — Comas, Lima. Proyecto grupal 2025.</p>
+    </div>
+    <div>
+      <h5>Navegación</h5>
+      <a href="#contexto">Contexto</a>
+      <a href="#solucion">Solución</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#apoyar">Apoyar</a>
+    </div>
+    <div>
+      <h5>Contacto</h5>
+      <a href="mailto:contacto@museocolli.org"><svg class="icon"><use href="#i-mail"/></svg> contacto@museocolli.org</a>
+      <span><svg class="icon"><use href="#i-pin"/></svg> Comas, Lima, Perú</span>
+    </div>
+    <div>
+      <h5>Síguenos</h5>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram"><svg class="icon"><use href="#i-globe"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg class="icon"><use href="#i-users"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg class="icon"><use href="#i-monitor"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 ONG Colli — Proyecto grupal. Todos los derechos reservados.</p>
+    <p>Hecho con <svg class="icon"><use href="#i-heart"/></svg> en Comas, Lima</p>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="to-top" aria-label="Volver arriba">
+  <svg class="icon icon-rotate"><use href="#i-arrow"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
