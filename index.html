@@ -39,6 +39,7 @@
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 6.5l9 6.5 9-6.5"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></symbol>
 </svg>
 
 <a class="skip-link" href="#inicio">Ir al contenido</a>
@@ -74,10 +75,7 @@
 
   <!-- HERO -->
   <section class="hero" id="inicio">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="hero-mountains"></div>
-      <div class="hero-ruins"></div>
-    </div>
+    <div class="hero-bg" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-content reveal">
         <p class="eyebrow eyebrow-light">— Comas, Lima · Proyecto grupal 2025</p>
@@ -327,28 +325,7 @@
         </div>
 
         <div class="laptop-mock reveal" style="--delay:.15s">
-          <div class="laptop-screen">
-            <div class="mock-browser-bar">
-              <span></span><span></span><span></span>
-            </div>
-            <div class="mock-page">
-              <div class="mock-nav">
-                <strong><svg class="icon"><use href="#i-museum"/></svg> Museo de los Colli</strong>
-                <span>Inicio&nbsp; Colecciones&nbsp; Historia&nbsp; Apoyar</span>
-              </div>
-              <div class="mock-hero">
-                <h5>Descubre la historia de una<br>cultura que perdura en el tiempo.</h5>
-                <span class="mock-btn">Explorar colecciones</span>
-              </div>
-              <div class="mock-stats">
-                <div><strong>+500</strong><small>Piezas</small></div>
-                <div><strong>6</strong><small>Salas virtuales</small></div>
-                <div><strong>360°</strong><small>Tour inmersivo</small></div>
-                <div><strong>100%</strong><small>Accesible</small></div>
-              </div>
-            </div>
-          </div>
-          <div class="laptop-base"></div>
+          <img src="assets/img/laptop-mockup.jpg" alt="Vista previa de museocolli.org en una laptop, mostrando la colección del Museo de los Colli">
         </div>
       </div>
 
@@ -381,72 +358,144 @@
     </div>
   </section>
 
+  <!-- LLAMADO A LA ACCIÓN -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="grid grid-2 cta-head reveal">
+        <div>
+          <p class="eyebrow eyebrow-light">— Nuestra solución</p>
+          <h2>La <span class="accent">historia</span> de los Colli<br>no puede esperar más.</h2>
+        </div>
+        <p class="lead">
+          Cada donación, compartido y visita al museo contribuye a que el legado de la
+          cultura Collique sobreviva para las próximas generaciones. Únete a nuestra
+          organización juvenil y sé parte del cambio.
+        </p>
+      </div>
+
+      <div class="grid grid-3 cta-cards">
+        <article class="cta-card reveal">
+          <img src="assets/img/cta-visitar.jpg" alt="Fachada del Museo de los Colli en Comas">
+          <div class="cta-card-body">
+            <h3>Visitar físicamente</h3>
+            <hr class="hr-short">
+            <p>El museo está en Comas, Lima. Coordina tu visita directamente con el Sr. Niquín para conocer las piezas originales de la cultura Collique.</p>
+            <span class="tags"><svg class="icon"><use href="#i-pin"/></svg> Comas, Lima Norte</span>
+          </div>
+        </article>
+        <article class="cta-card reveal" style="--delay:.1s">
+          <img src="assets/img/cta-adquirir.jpg" alt="Huacos y figuras de cerámica de la cultura Collique">
+          <div class="cta-card-body">
+            <h3>Adquirir productos</h3>
+            <hr class="hr-short">
+            <p>Compra libros, cuentos ilustrados y materiales educativos sobre los Colli. El 100% de las ganancias va directamente al sostenimiento del museo.</p>
+            <span class="tags"><svg class="icon"><use href="#i-bag"/></svg> Tienda online próximamente</span>
+          </div>
+        </article>
+        <article class="cta-card reveal" style="--delay:.2s">
+          <img src="assets/img/cta-compartir.jpg" alt="Vista aérea de la Fortaleza de Collique">
+          <div class="cta-card-body">
+            <h3>Compartir el proyecto</h3>
+            <hr class="hr-short">
+            <p>Difunde la historia del Museo de los Colli en tus redes. La visibilidad es la primera forma de apoyo que cualquier persona puede dar.</p>
+            <span class="tags">#MuseoDeLosColli</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-banner reveal">
+        <div>
+          <span class="icon-circle icon-circle-sm"><svg class="icon"><use href="#i-handheart"/></svg></span>
+          <div>
+            <p>Tu apoyo transforma historias en futuro.</p>
+            <small>Cada aporte, cada visita y cada voz cuentan para que nuestra cultura siga viva y sea reconocida.</small>
+          </div>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="#apoyar" class="btn btn-primary btn-sm"><svg class="icon"><use href="#i-heart"/></svg> Hacer una donación</a>
+          <a href="#equipo" class="btn btn-outline btn-sm"><svg class="icon"><use href="#i-users"/></svg> Ser voluntario</a>
+          <a href="#contexto" class="btn btn-outline btn-sm"><svg class="icon"><use href="#i-museum"/></svg> Visitar el museo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- EQUIPO -->
   <section class="section section-dark" id="equipo">
     <div class="container">
-      <div class="grid grid-2 equipo-head">
-        <div class="reveal">
-          <p class="eyebrow eyebrow-light">— Nuestro equipo</p>
-          <h2>Seis jóvenes, un <span class="accent">propósito</span></h2>
+      <div class="equipo-banner reveal">
+        <div class="grid grid-2 equipo-head">
+          <div>
+            <p class="eyebrow eyebrow-light">— 05 Equipo</p>
+            <h2>Seis jóvenes,<br>un <span class="accent">propósito</span></h2>
+            <hr class="hr-short">
+          </div>
+          <p class="lead">
+            Trabajo grupal de seis integrantes comprometidos con la preservación y visibilización
+            del patrimonio cultural de Lima Norte.
+          </p>
         </div>
-        <p class="lead reveal" style="--delay:.1s">
-          Trabajo grupal de seis integrantes comprometidos con la preservación y visibilización
-          del patrimonio cultural de Lima Norte.
-        </p>
+        <div class="equipo-stats">
+          <div><svg class="icon"><use href="#i-users"/></svg><strong>6</strong><small>Integrantes</small></div>
+          <div><svg class="icon"><use href="#i-target"/></svg><strong>1</strong><small>Misión</small></div>
+          <div><svg class="icon"><use href="#i-heart"/></svg><strong>∞</strong><small>Compromiso</small></div>
+          <div><svg class="icon"><use href="#i-vase"/></svg><strong>1</strong><small>Cultura</small></div>
+        </div>
       </div>
 
       <div class="grid grid-6 equipo-cards">
         <article class="card card-dark team-card reveal">
-          <span class="avatar">A<small>01</small></span>
+          <span class="avatar avatar-photo"><img src="assets/img/team-ana.jpg" alt="Ana Torres"><small>A</small></span>
           <h4>Ana Torres</h4>
           <span class="role">Coordinadora General</span>
-          <svg class="icon"><use href="#i-users"/></svg>
-          <p>Lidera la planificación estratégica y la coordinación del proyecto.</p>
+          <p>Lidera la planificación, organización y comunicación del proyecto.</p>
+          <span class="team-tag">#01</span>
         </article>
         <article class="card card-dark team-card reveal" style="--delay:.05s">
-          <span class="avatar">D<small>02</small></span>
+          <span class="avatar avatar-photo"><img src="assets/img/team-diego.jpg" alt="Diego Quispe"><small>D</small></span>
           <h4>Diego Quispe</h4>
           <span class="role">Comunicaciones</span>
-          <svg class="icon"><use href="#i-megaphone"/></svg>
-          <p>Encargado de la comunicación y difusión en redes y medios digitales.</p>
+          <p>Encargado de la estrategia comunicacional y redes sociales.</p>
+          <span class="team-tag">#02</span>
         </article>
         <article class="card card-dark team-card reveal" style="--delay:.1s">
-          <span class="avatar">V<small>03</small></span>
+          <span class="avatar avatar-photo"><img src="assets/img/team-valeria.jpg" alt="Valeria Huamán"><small>V</small></span>
           <h4>Valeria Huamán</h4>
           <span class="role">Diseño Digital</span>
-          <svg class="icon"><use href="#i-pencil"/></svg>
-          <p>Diseña experiencias visuales que conectan nuestra historia con las personas.</p>
+          <p>Diseña piezas gráficas y contenido visual para el proyecto.</p>
+          <span class="team-tag">#03</span>
         </article>
         <article class="card card-dark team-card reveal" style="--delay:.15s">
-          <span class="avatar">L<small>04</small></span>
+          <span class="avatar avatar-photo"><img src="assets/img/team-luis.jpg" alt="Luis Cárdenas"><small>L</small></span>
           <h4>Luis Cárdenas</h4>
           <span class="role">Gestión de Proyectos</span>
-          <svg class="icon"><use href="#i-calendar"/></svg>
-          <p>Organiza tareas, tiempos y recursos para lograr nuestros objetivos.</p>
+          <p>Planifica actividades, cronograma y seguimiento de objetivos.</p>
+          <span class="team-tag">#04</span>
         </article>
         <article class="card card-dark team-card reveal" style="--delay:.2s">
-          <span class="avatar">S<small>05</small></span>
+          <span class="avatar avatar-photo"><img src="assets/img/team-sofia.jpg" alt="Sofía Mendoza"><small>S</small></span>
           <h4>Sofía Mendoza</h4>
           <span class="role">Investigación Cultural</span>
-          <svg class="icon"><use href="#i-search"/></svg>
-          <p>Investiga y documenta el patrimonio Collique para darle voz y valor.</p>
+          <p>Investiga y documenta la historia y cultura Collique.</p>
+          <span class="team-tag">#05</span>
         </article>
         <article class="card card-dark team-card reveal" style="--delay:.25s">
-          <span class="avatar">C<small>06</small></span>
+          <span class="avatar avatar-photo"><img src="assets/img/team-carlos.jpg" alt="Carlos Flores"><small>C</small></span>
           <h4>Carlos Flores</h4>
           <span class="role">Tecnología y Plataforma</span>
-          <svg class="icon"><use href="#i-monitor"/></svg>
-          <p>Desarrolla y mantiene las herramientas tecnológicas del proyecto.</p>
+          <p>Desarrolla y mantiene la plataforma digital del proyecto.</p>
+          <span class="team-tag">#06</span>
         </article>
       </div>
 
-      <div class="split-banner reveal">
-        <div><span class="icon-circle icon-circle-sm"><svg class="icon"><use href="#i-handheart"/></svg></span>
-          <p>Creemos en el poder de la juventud para generar cambio.</p>
+      <div class="cta-banner reveal">
+        <div>
+          <span class="icon-circle icon-circle-sm"><svg class="icon"><use href="#i-users"/></svg></span>
+          <p>Cada uno aporta su talento para que la cultura Collique siga viva y sea reconocida.</p>
         </div>
-        <div><span class="icon-circle icon-circle-sm"></span>
-          <p class="accent">Unidos por nuestra historia, trabajando por nuestro futuro.</p>
-        </div>
+        <a href="#apoyar" class="btn btn-primary btn-sm">
+          <svg class="icon"><use href="#i-users"/></svg> Únete a nuestro equipo <svg class="icon"><use href="#i-arrow"/></svg>
+        </a>
       </div>
     </div>
   </section>
