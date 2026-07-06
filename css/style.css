@@ -275,20 +275,38 @@ ul { list-style: none; }
 .teaser-cards { margin-top: 8px; }
 
 /* ---------- Contexto ---------- */
-.contexto-top { margin-bottom: 46px; gap: 46px; }
-.contexto-top h2 { margin-bottom: 18px; }
-.pill {
-  display: inline-flex; align-items: center; gap: 8px;
-  border: 1px solid var(--border-gold); border-radius: 999px;
-  padding: 9px 18px; font-size: .85rem; color: var(--gold); margin-top: 22px;
-}
 .media-card { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border-gold); background: var(--bg-dark-3); }
 .media-art { height: 220px; }
 .media-art-pottery {
-  background-image: url("../assets/img/museum-interior.jpg");
+  background-image: url("../assets/img/museo-colli-real.jpg");
   background-size: cover;
   background-position: center;
 }
+.media-art-puruchuco {
+  background-image: url("../assets/img/museo-puruchuco.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.media-art-huallamarca {
+  background-image: url("../assets/img/museo-huallamarca.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.media-art-pachacamac {
+  background-image: url("../assets/img/museo-pachacamac.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.media-art-sican {
+  background-image: url("../assets/img/museo-sican.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.contexto-museos {
+  margin-top: 34px; margin-bottom: 46px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.contexto-museos .media-art { height: 170px; }
 .media-caption { padding: 22px 26px; }
 .media-caption h4 { display: flex; align-items: center; gap: 8px; color: var(--gold); font-size: .98rem; margin-bottom: 8px; }
 .media-caption p { font-size: .88rem; }
@@ -359,6 +377,13 @@ ul { list-style: none; }
 /* ---------- Solucion detallada ---------- */
 .solucion-head { gap: 40px; margin-bottom: 50px; align-items: center; }
 .solucion-cards { margin-bottom: 50px; }
+
+.info-general { margin-bottom: 56px; padding-bottom: 46px; border-bottom: 1px solid var(--border-gold); }
+.info-general h3 { margin-bottom: 26px; }
+.info-mv { margin-bottom: 26px; }
+.info-bottom { margin-top: 26px; }
+.info-recap { margin-top: 26px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.info-recap .pill { margin-top: 0; }
 
 .split-banner {
   display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
@@ -475,6 +500,17 @@ ul { list-style: none; }
   padding: 5px 14px; border-radius: 999px; letter-spacing: .04em;
 }
 
+.donate-note { text-align: center; color: var(--text-muted); font-size: .88rem; margin: -22px 0 34px; }
+
+.donate-custom {
+  display: flex; justify-content: space-between; align-items: center; gap: 30px;
+  margin-bottom: 40px;
+}
+.donate-custom h4 { display: flex; align-items: center; gap: 8px; }
+.donate-custom > div:first-child p { font-size: .9rem; margin-top: 6px; max-width: 460px; }
+.donate-custom-form { flex: none; width: 340px; }
+.donate-custom-form .form-note { text-align: right; }
+
 .apoyar-bottom { align-items: stretch; }
 .newsletter-form h4 { display: flex; align-items: center; gap: 8px; }
 .newsletter-form p { font-size: .88rem; margin: 8px 0 20px; }
@@ -485,6 +521,11 @@ ul { list-style: none; }
   color: var(--text-cream); font-family: var(--sans); font-size: .9rem;
 }
 .form-row input:focus { outline: 2px solid var(--gold); }
+.checkbox-row {
+  display: flex; align-items: center; gap: 8px; margin-top: 14px;
+  font-size: .82rem; color: var(--text-muted); cursor: pointer;
+}
+.checkbox-row input { accent-color: var(--gold); width: 15px; height: 15px; flex: none; }
 .form-note { display: block; margin-top: 12px; color: var(--gold); font-size: .82rem; min-height: 1em; }
 
 /* ---------- Footer ---------- */
@@ -553,6 +594,8 @@ ul { list-style: none; }
   .split-banner > div:last-child { border-left: none; padding-left: 0; border-top: 1px solid var(--border-gold); padding-top: 20px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .donate-featured { transform: none; }
+  .donate-custom { flex-direction: column; align-items: stretch; }
+  .donate-custom-form { width: 100%; }
 }
 
 @media (max-width: 560px) {

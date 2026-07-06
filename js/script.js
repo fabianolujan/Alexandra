@@ -70,8 +70,25 @@ document.addEventListener('DOMContentLoaded', () => {
     newsletterForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const note = newsletterForm.querySelector('.form-note');
-      note.textContent = '¡Gracias por suscribirte! Pronto tendrás noticias nuestras.';
-      newsletterForm.querySelector('input').value = '';
+      const wantsVoluntariado = newsletterForm.querySelector('[name="voluntariado"]').checked;
+      note.textContent = wantsVoluntariado
+        ? '¡Gracias por suscribirte! Te escribiremos con novedades y también con información para ser voluntario.'
+        : '¡Gracias por suscribirte! Pronto tendrás noticias nuestras.';
+      newsletterForm.querySelector('input[type="email"]').value = '';
+      newsletterForm.querySelector('[name="voluntariado"]').checked = false;
+    });
+  }
+
+  // Custom donation amount demo (no payment gateway wired yet)
+  const donateCustomForm = document.querySelector('.donate-custom-form');
+  if (donateCustomForm) {
+    donateCustomForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const note = donateCustomForm.querySelector('.form-note');
+      const amountInput = donateCustomForm.querySelector('input[type="number"]');
+      const amount = amountInput.value;
+      note.textContent = `¡Gracias por tu aporte de S/ ${amount}! Pronto habilitaremos el pago en línea para completarlo.`;
+      amountInput.value = '';
     });
   }
 });
